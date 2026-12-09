@@ -1,0 +1,7 @@
+# What the app needs to RUN. Exact versions, so every machine gets the same code.
+# Install with:  python -m pip install -r requirements.txt
+fastapi==0.165.2        # the web framework: routes, validation, JSON
+uvicorn==0.56.0         # the server that actually listens on the port
+python-dotenv==1.2.4    # reads the .env file
+pydantic==2.14.4        # data shapes and validation (backend/models.py imports it by name)
+anthropic==2.18.0       # the Claude SDK. Only backend/llm.py imports it.

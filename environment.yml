@@ -1,0 +1,14 @@
+# The conda route. Use this OR the venv route in the README, not both.
+#   conda env create -f environment.yml
+#   conda activate helpdesk
+#
+# conda supplies Python itself; the packages still come from the same
+# requirements files, so venv users and conda users get identical versions.
+name: helpdesk
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements-dev.txt

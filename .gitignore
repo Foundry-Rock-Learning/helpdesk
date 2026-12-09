@@ -1,0 +1,24 @@
+# Virtual environments: rebuilt from requirements.txt, never committed
+.venv/
+venv/
+
+# Secrets and machine-specific settings (.env.example is committed instead)
+.env
+
+# Local data: the database is rebuilt from data/seed_tickets.json
+data/*.db
+
+# Your own eval runs. Results the team wants to keep are committed under another name.
+evals/results/results.csv
+
+# Python and tool caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editor and operating-system clutter
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+# Settings for the tools this repo uses. Dependencies are NOT listed here:
+# they live in requirements.txt and requirements-dev.txt.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]      # lets tests "import backend" from the repo root
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]   # style errors, unused names, import order, likely bugs

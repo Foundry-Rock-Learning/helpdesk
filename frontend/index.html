@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helpdesk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Helpdesk</h1>
+    <p id="connection" class="muted">Connecting to the API…</p>
+  </header>
+
+  <main>
+    <p id="error" class="error" hidden></p>
+
+    <section class="tiles" aria-label="Summary">
+      <div class="tile"><span id="count-open" class="number">–</span><span class="label">Open</span></div>
+      <div class="tile"><span id="count-overdue" class="number warn">–</span><span class="label">Overdue</span></div>
+      <div class="tile"><span id="count-closed" class="number">–</span><span class="label">Closed</span></div>
+    </section>
+
+    <section>
+      <h2>New ticket</h2>
+      <form id="new-ticket">
+        <label>What is wrong?
+          <input name="title" required minlength="3" maxlength="120" placeholder="Laptop will not start">
+        </label>
+        <label class="wide">What happened? (optional)
+          <textarea name="description" maxlength="2000" rows="2" placeholder="Black screen since this morning, charger light is off"></textarea>
+        </label>
+        <label>Your name
+          <input name="requester" required maxlength="60" placeholder="Priya">
+        </label>
+        <label>Priority
+          <select name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </label>
+        <button type="submit">Open ticket</button>
+      </form>
+    </section>
+
+    <section>
+      <div class="row">
+        <h2>Tickets</h2>
+        <label class="inline">Show
+          <select id="filter">
+            <option value="open" selected>Open</option>
+            <option value="closed">Closed</option>
+            <option value="">All</option>
+          </select>
+        </label>
+      </div>
+      <table>
+        <thead>
+          <tr><th>#</th><th>Ticket</th><th>Requester</th><th>Priority</th><th>AI suggestion</th><th>Status</th><th></th></tr>
+        </thead>
+        <tbody id="tickets"></tbody>
+      </table>
+      <p id="empty" class="muted" hidden>No tickets to show.</p>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

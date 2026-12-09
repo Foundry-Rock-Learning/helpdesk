@@ -1,0 +1,12 @@
+[
+  {"title": "Laptop will not connect to the VPN", "requester": "Priya", "priority": "high", "status": "open", "hours_ago": 6,
+   "description": "Working from home today. The VPN client says 'authentication failed' every time, so I cannot reach any internal system."},
+  {"title": "Request access to the finance shared drive", "requester": "Marcus", "priority": "medium", "status": "open", "hours_ago": 3,
+   "description": "I start helping with month-end next week. My manager has approved it."},
+  {"title": "New starter needs a second monitor", "requester": "Rui", "priority": "low", "status": "open", "hours_ago": 30,
+   "description": "Our new analyst joins on the 15th and would like a second screen at her desk."},
+  {"title": "Password reset for the payroll system", "requester": "Priya", "priority": "high", "status": "closed", "hours_ago": 50,
+   "description": "Locked out of payroll after three wrong attempts. The payroll run is today."},
+  {"title": "Printer on floor 2 is offline", "requester": "Marcus", "priority": "medium", "status": "open", "hours_ago": 30,
+   "description": "The floor 2 printer shows as offline for everyone. We are walking to floor 3 to print for now."}
+]

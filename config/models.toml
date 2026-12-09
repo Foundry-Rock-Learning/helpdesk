@@ -1,0 +1,34 @@
+# The Claude models this repo knows about, what they cost, and how we call them.
+# This is the ONLY place a price or a model ID is written down.
+#
+# Model IDs:  https://platform.claude.com/docs/en/about-claude/models/overview
+# Prices:     https://platform.claude.com/docs/en/about-claude/pricing
+# Both copied on 8 December 2026. Prices are US dollars per million tokens (MTok).
+# Prices and models change: if you edit a number here, change the date above too.
+
+[request]
+max_tokens = 2000        # ceiling on one reply; the model's thinking counts towards it
+effort = "low"           # how hard the model thinks: low, medium or high. Triage is a small job.
+timeout_seconds = 20     # give up on a call after this long
+max_retries = 1          # the SDK retries timeouts, rate limits and server errors this many times
+
+[models.claude-haiku-5-5]
+short_name = "haiku"
+input_per_mtok = 0.10    # for prompts up to 100,000 tokens; ours are a few hundred
+output_per_mtok = 0.50
+
+[models.claude-sonnet-5-5]
+short_name = "sonnet"
+input_per_mtok = 2.00
+output_per_mtok = 10.00
+
+[models.claude-opus-5-5]
+short_name = "opus"
+input_per_mtok = 4.00
+output_per_mtok = 20.00
+
+# Not a model: the keyword rules in backend/llm.py that stand in for one. Free and offline.
+[models.fake-keyword-rules]
+short_name = "fake"
+input_per_mtok = 0.0
+output_per_mtok = 0.0
