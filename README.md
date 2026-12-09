@@ -35,7 +35,7 @@ helpdesk/
 │   └── eval_results.ipynb reads the eval results and charts them
 ├── frontend/              the web page (no build step)
 ├── tests/                 automated checks, run with "pytest"; none of them calls a real model
-├── scripts/               one-off commands
+├── scripts/               one-off commands; run them from the repo root: "python -m scripts.seed_db"
 ├── data/                  seed_tickets.json is committed; helpdesk.db is not
 ├── docs/                  how the pieces fit together; what to do if a key leaks
 ├── .github/workflows/     the checks that run on every pull request, with no key
